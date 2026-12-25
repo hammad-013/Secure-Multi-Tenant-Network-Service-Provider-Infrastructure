@@ -1,1 +1,1 @@
-This Repo contains `Packet Tracer` file and documentation for _Design and Implementation of a Secure Multi-Tenant Network Service Provider Infrastructure_.
+This Repo contains `Packet Tracer` file and documentation for Design and Implementation of a _Secure Multi-Tenant Network Service Provider Infrastructure_.
